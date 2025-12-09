@@ -1,0 +1,8 @@
+<svg width="80" height="80" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="40" cy="40" r="40" fill="#1E3A8A"/>
+  <circle cx="40" cy="40" r="35" fill="none" stroke="#F59E0B" stroke-width="2"/>
+  <path d="M25 45 Q40 25 55 45 Q40 35 25 45" fill="#F59E0B"/>
+  <path d="M30 50 L50 50 Q45 55 40 55 Q35 55 30 50" fill="#F59E0B"/>
+  <text x="40" y="65" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="white">SHINE BRIDGE</text>
+  <text x="40" y="73" text-anchor="middle" font-family="Arial, sans-serif" font-size="6" fill="white">FOUNDATION</text>
+</svg>
