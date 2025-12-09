@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion'
-import { Quote, Star, Heart, TrendingUp, Users, BookOpen, Award } from 'lucide-react'
+import { Quote, Star, TrendingUp, Users, BookOpen, Award } from 'lucide-react'
 import { Link } from 'react-router-dom'
 
 const Impact = () => {
